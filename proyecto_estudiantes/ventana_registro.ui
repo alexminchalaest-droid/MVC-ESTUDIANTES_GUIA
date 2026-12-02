@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VentanaRegistro</class>
+ <widget class="QMainWindow" name="VentanaRegistro">
+  <property name="windowTitle"><string>TEC Azuay - Sistema de Registro</string></property>
+  <property name="minimumSize"><size><width>900</width><height>760</height></size></property>
+  <property name="geometry"><rect><x>0</x><y>0</y><width>1060</width><height>850</height></rect></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="layout_principal">
+    <property name="leftMargin"><number>24</number></property><property name="topMargin"><number>18</number></property>
+    <property name="rightMargin"><number>24</number></property><property name="bottomMargin"><number>18</number></property>
+    <item>
+     <layout class="QHBoxLayout" name="cabecera">
+      <item><widget class="QLabel" name="label_5"><property name="minimumSize"><size><width>100</width><height>70</height></size></property><property name="text"><string>REGISTRO</string></property><property name="alignment"><set>Qt::AlignmentFlag::AlignCenter</set></property></widget></item>
+      <item>
+       <layout class="QVBoxLayout" name="titulos">
+        <item><widget class="QLabel" name="label"><property name="text"><string>Sistema de Registro de Estudiantes</string></property><property name="styleSheet"><string>font-size: 22px; font-weight: 700;</string></property></widget></item>
+        <item><widget class="QLabel" name="lbl_subtitulo"><property name="text"><string>Ingrese los datos del estudiante</string></property></widget></item>
+       </layout>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QFrame" name="tarjeta">
+      <property name="frameShape"><enum>QFrame::Shape::StyledPanel</enum></property>
+      <layout class="QFormLayout" name="formulario">
+       <property name="horizontalSpacing"><number>16</number></property><property name="verticalSpacing"><number>9</number></property>
+       <item row="0" column="0"><widget class="QLabel" name="lbl_nombre"><property name="text"><string>Nombres:</string></property></widget></item>
+       <item row="0" column="1"><widget class="QLineEdit" name="txt_nombre"/></item>
+       <item row="1" column="0"><widget class="QLabel" name="lbl_apellido"><property name="text"><string>Apellidos:</string></property></widget></item>
+       <item row="1" column="1"><widget class="QLineEdit" name="txt_apellido"/></item>
+       <item row="2" column="0"><widget class="QLabel" name="lbl_cedula"><property name="text"><string>Cédula:</string></property></widget></item>
+       <item row="2" column="1"><widget class="QLineEdit" name="txt_cedula"/></item>
+       <item row="3" column="0"><widget class="QLabel" name="lbl_celular"><property name="text"><string>Celular:</string></property></widget></item>
+       <item row="3" column="1"><widget class="QLineEdit" name="txt_celular"/></item>
+       <item row="4" column="0"><widget class="QLabel" name="lbl_direccion"><property name="text"><string>Dirección:</string></property></widget></item>
+       <item row="4" column="1"><widget class="QLineEdit" name="txt_direccion"/></item>
+       <item row="5" column="0"><widget class="QLabel" name="lbl_estado"><property name="text"><string>Estado civil:</string></property></widget></item>
+       <item row="5" column="1"><widget class="QComboBox" name="cmb_estado_civil"/></item>
+       <item row="6" column="0"><widget class="QLabel" name="lbl_genero"><property name="text"><string>Género:</string></property></widget></item>
+       <item row="6" column="1">
+        <widget class="QFrame" name="grupo_genero">
+         <property name="frameShape"><enum>QFrame::Shape::NoFrame</enum></property>
+         <layout class="QHBoxLayout" name="layout_genero">
+          <property name="leftMargin"><number>0</number></property><property name="topMargin"><number>0</number></property><property name="rightMargin"><number>0</number></property><property name="bottomMargin"><number>0</number></property>
+          <item><widget class="QRadioButton" name="rb_masculino"><property name="text"><string>Masculino</string></property></widget></item>
+          <item><widget class="QRadioButton" name="rb_femenino"><property name="text"><string>Femenino</string></property></widget></item>
+          <item><spacer name="espacio_genero"><property name="orientation"><enum>Qt::Orientation::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+         </layout>
+        </widget>
+       </item>
+       <item row="7" column="1"><widget class="QCheckBox" name="chk_terminos"><property name="text"><string>Acepto los términos y condiciones</string></property></widget></item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="acciones_formulario">
+      <item><spacer name="espacio_acciones"><property name="orientation"><enum>Qt::Orientation::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+      <item><widget class="QPushButton" name="pushButton"><property name="text"><string>Limpiar</string></property></widget></item>
+      <item><widget class="QPushButton" name="pushButton_2"><property name="text"><string>Guardar</string></property><property name="default"><bool>true</bool></property></widget></item>
+     </layout>
+    </item>
+    <item><widget class="QLabel" name="lbl_tabla"><property name="text"><string>Estudiantes registrados</string></property><property name="styleSheet"><string>font-size: 16px; font-weight: 700;</string></property></widget></item>
+    <item><widget class="QTableWidget" name="tabla"><property name="columnCount"><number>7</number></property><property name="rowCount"><number>0</number></property><property name="minimumHeight"><number>220</number></property><property name="alternatingRowColors"><bool>true</bool></property></widget></item>
+    <item>
+     <layout class="QHBoxLayout" name="acciones_tabla">
+      <item><spacer name="espacio_tabla"><property name="orientation"><enum>Qt::Orientation::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+      <item><widget class="QPushButton" name="btn_eliminar"><property name="text"><string>Eliminar seleccionado</string></property></widget></item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

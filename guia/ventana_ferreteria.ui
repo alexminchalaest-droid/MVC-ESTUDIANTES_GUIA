@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VentanaFerreteria</class>
+ <widget class="QMainWindow" name="VentanaFerreteria">
+  <property name="windowTitle"><string>Ferretería El Vado - Sistema de ventas</string></property>
+  <property name="minimumSize"><size><width>820</width><height>590</height></size></property>
+  <property name="geometry"><rect><x>0</x><y>0</y><width>960</width><height>700</height></rect></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="layout_principal">
+    <property name="leftMargin"><number>22</number></property>
+    <property name="topMargin"><number>18</number></property>
+    <property name="rightMargin"><number>22</number></property>
+    <property name="bottomMargin"><number>18</number></property>
+    <item>
+     <layout class="QHBoxLayout" name="cabecera">
+      <item>
+       <widget class="QLabel" name="lbl_logo">
+        <property name="minimumSize"><size><width>92</width><height>68</height></size></property>
+        <property name="text"><string>FERRETERÍA</string></property>
+        <property name="alignment"><set>Qt::AlignmentFlag::AlignCenter</set></property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="titulos">
+        <item>
+         <widget class="QLabel" name="lbl_titulo">
+          <property name="text"><string>FERRETERÍA EL VADO</string></property>
+          <property name="styleSheet"><string>font-size: 23px; font-weight: 700;</string></property>
+         </widget>
+        </item>
+        <item><widget class="QLabel" name="lbl_subtitulo"><property name="text"><string>Inventario y ventas</string></property></widget></item>
+       </layout>
+      </item>
+      <item>
+       <spacer name="espacio_cabecera">
+        <property name="orientation"><enum>Qt::Orientation::Horizontal</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+       </spacer>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QFrame" name="tarjeta">
+      <property name="frameShape"><enum>QFrame::Shape::StyledPanel</enum></property>
+      <layout class="QVBoxLayout" name="layout_formulario">
+       <item>
+        <widget class="QLabel" name="lbl_formulario">
+         <property name="text"><string>Registrar producto</string></property>
+         <property name="styleSheet"><string>font-size: 16px; font-weight: 700;</string></property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="campos_producto">
+         <item><widget class="QLineEdit" name="txt_nombre"><property name="placeholderText"><string>Nombre del producto</string></property></widget></item>
+         <item><widget class="QLineEdit" name="txt_precio"><property name="placeholderText"><string>Precio (ej. 8.50)</string></property></widget></item>
+         <item><widget class="QLineEdit" name="txt_stock"><property name="placeholderText"><string>Stock inicial</string></property></widget></item>
+         <item><widget class="QPushButton" name="btn_limpiar"><property name="text"><string>Limpiar</string></property></widget></item>
+         <item><widget class="QPushButton" name="btn_guardar"><property name="text"><string>Guardar producto</string></property></widget></item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="titulo_inventario">
+      <item>
+       <widget class="QLabel" name="lbl_productos">
+        <property name="text"><string>Inventario de productos</string></property>
+        <property name="styleSheet"><string>font-size: 16px; font-weight: 700;</string></property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="espacio_productos">
+        <property name="orientation"><enum>Qt::Orientation::Horizontal</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+       </spacer>
+      </item>
+      <item><widget class="QLabel" name="lbl_total_productos"><property name="text"><string>0 productos</string></property></widget></item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QTableWidget" name="tabla_productos">
+      <property name="minimumHeight"><number>230</number></property>
+      <property name="alternatingRowColors"><bool>true</bool></property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QFrame" name="tarjeta_venta">
+      <property name="frameShape"><enum>QFrame::Shape::StyledPanel</enum></property>
+      <layout class="QHBoxLayout" name="layout_venta">
+       <item><widget class="QLabel" name="lbl_cantidad"><property name="text"><string>Cantidad a vender:</string></property></widget></item>
+       <item>
+        <widget class="QSpinBox" name="spin_cantidad">
+         <property name="minimum"><number>1</number></property>
+         <property name="maximum"><number>999999</number></property>
+        </widget>
+       </item>
+       <item><widget class="QPushButton" name="btn_vender"><property name="text"><string>Vender seleccionado</string></property></widget></item>
+       <item>
+        <spacer name="espacio_venta">
+         <property name="orientation"><enum>Qt::Orientation::Horizontal</enum></property>
+         <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+        </spacer>
+       </item>
+       <item><widget class="QPushButton" name="btn_anular"><property name="text"><string>Anular última venta</string></property></widget></item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

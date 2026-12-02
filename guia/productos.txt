@@ -1,0 +1,4 @@
+1,Martillo,8.50,20
+2,Caja de clavos,2.25,50
+3,Cinta métrica,4.00,15
+4,aasfkas,1231.00,1121

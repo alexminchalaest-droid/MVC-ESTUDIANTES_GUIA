@@ -1,0 +1,53 @@
+QMainWindow {
+    background: #f2f5f9;
+    color: #17213d;
+    font-family: "Segoe UI";
+    font-size: 10pt;
+}
+QLabel { color: #26334f; }
+QFrame#tarjeta, QFrame#tarjeta_venta {
+    background: #ffffff;
+    border: 1px solid #d6deea;
+    border-radius: 12px;
+    padding: 8px;
+}
+QLineEdit, QSpinBox {
+    background: #ffffff;
+    color: #17213d;
+    border: 1px solid #c8d1df;
+    border-radius: 6px;
+    padding: 7px 9px;
+    min-height: 20px;
+}
+QLineEdit:focus, QSpinBox:focus { border: 2px solid #3d5ba9; }
+QLineEdit[error="true"] { border: 2px solid #c43d3d; background: #fff1f0; }
+QPushButton {
+    background: #3d55a5;
+    color: white;
+    border: 0;
+    border-radius: 7px;
+    padding: 9px 16px;
+    font-weight: 700;
+}
+QPushButton:hover { background: #2f4387; }
+QPushButton:disabled { background: #cbd2df; color: #68728a; }
+QTableWidget {
+    background: #ffffff;
+    color: #17213d;
+    alternate-background-color: #f5f6fb;
+    border: 1px solid #d6deea;
+    border-radius: 8px;
+    gridline-color: #e4e8f0;
+}
+QTableWidget::item:selected {
+    background: #dce5fb;
+    color: #17213d;
+}
+QHeaderView::section {
+    background: #263b7a;
+    color: #ffffff;
+    padding: 8px;
+    border: 0;
+    font-weight: 700;
+}
+QStatusBar { background: #e5eaf4; color: #35415c; }
